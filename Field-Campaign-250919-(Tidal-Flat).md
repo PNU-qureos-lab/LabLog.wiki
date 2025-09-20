@@ -15,5 +15,7 @@
    - 9/20(토): 적지 선정을 위한 자료처리
    - 9/21(일): 오전 8시 집합 후 20m x 20m 격자 조사 수행 (1m 간격으로 총 400개 정점)
  
+<img width="1167" height="651" alt="image" src="https://github.com/user-attachments/assets/183ae1f3-cb93-423f-b7c5-65d3ce3f245c" />
+
 
  
