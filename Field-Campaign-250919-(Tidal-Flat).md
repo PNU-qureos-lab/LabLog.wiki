@@ -15,9 +15,10 @@
    - 9/20(토): 적지 선정을 위한 자료처리
    - 9/21(일): 오전 8시 집합 후 20m x 20m 격자 조사 수행 (1m 간격으로 총 400개 정점)
  
-   <img width="600" height="360" alt="image" src="https://github.com/user-attachments/assets/183ae1f3-cb93-423f-b7c5-65d3ce3f245c" />
+   - <img width="600" height="360" alt="image" src="https://github.com/user-attachments/assets/183ae1f3-cb93-423f-b7c5-65d3ce3f245c" />
 
-- 결과 
+- 결과
+   - 9/19 촬영한 상포에 대한 NDVI 영상 (RedEdge영상으로부터 mosaic) 
    - <img width="614" height="405" alt="KakaoTalk_20250920_212217486" src="https://github.com/user-attachments/assets/152279ce-2e12-4a2c-b62e-4eab90e97ff6" />
 
 
